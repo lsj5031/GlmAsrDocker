@@ -475,9 +475,13 @@ Contributions welcome! We especially value:
 
 ## 📜 Acknowledgments
 
-Built upon excellent work by:
+This project includes code and design patterns inspired by:
+
 - **GLM-ASR** - Speech recognition model by [ZAI Organization](https://huggingface.co/zai-org)
 - **faster-whisper-server** - Architecture by [Fedir Zadniprovskyi](https://github.com/fedirz/faster-whisper-server)
+
+Built upon excellent work by:
+
 - **FastAPI** - Python web framework
 - **HuggingFace** - Transformers library and model hub
 - **PyTorch** - Deep learning infrastructure

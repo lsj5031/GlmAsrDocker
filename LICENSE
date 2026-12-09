@@ -19,9 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-This project includes code and design patterns inspired by:
-- GLM-ASR model by ZAI organization (https://huggingface.co/zai-org)
-- faster-whisper-server by Fedir Zadniprovskyi (https://github.com/fedirz/faster-whisper-server)
