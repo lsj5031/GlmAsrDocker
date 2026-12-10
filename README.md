@@ -1,4 +1,4 @@
-# GLM-ASR
+# GlmAsrDocker
 
 A production-ready FastAPI-based speech-to-text service powered by the GLM-ASR-Nano model. Transcribe audio and video files with ease using this OpenAI-compatible API.
 
